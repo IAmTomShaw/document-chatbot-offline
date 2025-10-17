@@ -1,0 +1,4 @@
+foundry-local-sdk
+streamlit
+PyPDF2
+openai
